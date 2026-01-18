@@ -1,0 +1,19 @@
+# Data & model folders
+Data/
+Model/
+Multi-graph/
+# Python cache
+__pycache__/
+*.pyc
+
+# ML artifacts
+*.pkl
+*.h5
+*.pt
+*.ckpt
+*.npy
+*.npz
+
+# Logs & outputs
+outputs/
+logs/
